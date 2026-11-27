@@ -43,7 +43,13 @@ Aperçu local : `python3 -m http.server 8080` à la racine, puis http://localhos
 - Photos sources : `~/Documents/Documents/MAZE Planner/LIGHT ON/3 - LIGHT ON RUN/Site Web/Sélection photos site web Run/`. Noms de fichiers descriptifs (ce que montre la photo), textes alternatifs descriptifs en FR/EN/DE.
 - Chaque page doit proposer un bouton S'inscrire bien visible ; un seul bouton plein par groupe de boutons.
 - Vidéos : extraits hébergés nativement (`<video>`). Exception validée par Magali le 21/10/2026 : l'aftermovie 2026 (fichier « 2026_LIGHT ON RUN Madine**_Aftermovie », 2 min, 4K, trop lourd pour Hostinger) est sur YouTube (`O8Q7EVhkZ-k`), affiché sur `medias.html#film` par le lecteur « au clic » du Trail (`.film-frame`, YouTube sans cookie chargé seulement au clic, image `assets/video/film-2026-poster.jpg`). Bouton « ▶ Voir le film » sur l'accueil vers youtu.be.
-- Les styles de la refonte sont à la fin de `assets/css/site.css` ; changer le `?v=` des liens CSS/JS après chaque modification (convention actuelle : `site.css?v=20271021c`).
+- Les styles de la refonte sont à la fin de `assets/css/site.css` ; changer le `?v=` des liens CSS/JS après chaque modification (convention actuelle : `site.css?v=20261127a` et `site.js?v=20261127a`).
+
+## Bandeau promo (Black Friday 2026)
+
+- Bandeau orange `.promo-bar` en haut des 33 pages (FR/EN/DE), repris du site TRAIL : -15 % avec le code BF2026 jusqu'au dimanche 29/11/2026 23h59, lien vers l'inscription njuko. Un clic sur le code le copie. Un petit script juste après le bandeau le retire seul à partir du 30/11/2026 0h (heure de Paris).
+- Mobile : le lien S'inscrire du bandeau est masqué (doublon avec le bouton de l'en-tête) et le menu remonte l'en-tête en haut de l'écran avant de s'ouvrir.
+- À supprimer du HTML après l'offre (bloc commenté « BANDEAU BLACK FRIDAY » dans chaque page). Les styles `.promo-bar`/`.pb-*` et le script de copie du code dans `site.js` peuvent resservir pour une prochaine offre.
 
 ## Ton rédactionnel LIGHT ON
 

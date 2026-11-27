@@ -1476,3 +1476,22 @@ section.pad + section.pad { padding-top: 0; }
   .film-frame.playing::before, .film-frame.playing .film-play { opacity: 0; pointer-events: none; }
   @media (max-width: 640px) { .film-play { width: 70px; height: 70px; } .film-play svg { width: 27px; height: 27px; } }
   .film-frame { border-radius: 0 !important; border: 0; }
+
+  /* ============ BANDEAU PROMO (Black Friday 2026) : au-dessus de tout, défile avec la page ============ */
+  .promo-bar { background: var(--accent); color: var(--on-accent); }
+  .promo-inner { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 24px; min-height: 44px; padding-block: 7px; text-align: center; }
+  .promo-bar p { margin: 0; font-family: var(--display); text-transform: uppercase; letter-spacing: .05em; font-size: 13px; line-height: 1.6; }
+  .promo-bar p b { font-weight: 700; margin-right: 4px; }
+  .pb-code { appearance: none; display: inline-flex; align-items: center; gap: 7px; border: 0; border-radius: 0; background: var(--bg); color: #fff; font-family: var(--display); font-weight: 700; font-size: 13px; letter-spacing: .12em; line-height: 1; padding: 6px 9px 6px 10px; margin: 0 3px; cursor: pointer; vertical-align: 1px; }
+  .pb-code svg { width: 13px; height: 13px; opacity: .7; }
+  .pb-code:hover { background: #111; }
+  .pb-code:hover svg { opacity: 1; }
+  .pb-code:focus-visible, .pb-go:focus-visible { outline: 2px solid var(--bg); outline-offset: 2px; }
+  .pb-go { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; color: var(--on-accent); border-bottom: 2px solid currentColor; padding-bottom: 1px; white-space: nowrap; }
+  .pb-go:hover { color: #fff; }
+  @media (max-width: 640px) {
+    /* mobile : le bouton S'inscrire de l'en-tête est juste dessous, le lien du bandeau ferait doublon */
+    .pb-go { display: none; }
+    .promo-inner { padding-block: 7px; }
+    .promo-bar p, .pb-code { font-size: 11.5px; }
+  }
