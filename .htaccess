@@ -74,4 +74,12 @@ RewriteCond %{THE_REQUEST} \s/+en/index\.html[\s?] [NC]
 RewriteRule ^en/index\.html$ https://www.lightonrun.com/en/ [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+de/index\.html[\s?] [NC]
 RewriteRule ^de/index\.html$ https://www.lightonrun.com/de/ [R=301,L]
+
+# Anciennes adresses de l'ancien site Wix (« Foulées de Madine »), signalées en 404 par la Search Console (12/2026)
+RewriteRule ^resultats-(foulees-de-madine)?/?$ https://www.lightonrun.com/resultats.html [R=301,L,NC]
+RewriteRule ^_files/ugd/[^/]+\.pdf$ https://www.lightonrun.com/resultats.html [R=301,L,NC]
+RewriteRule ^benevoles/?$ https://www.lightonrun.com/communaute.html [R=301,L,NC]
+RewriteRule ^participants/?$ https://www.lightonrun.com/infos.html [R=301,L,NC]
+RewriteRule ^(le-running|foulees-de-madine)/?$ https://www.lightonrun.com/ [R=301,L,NC]
+RewriteRule ^events/ https://www.lightonrun.com/ [R=301,L,NC]
 </IfModule>
